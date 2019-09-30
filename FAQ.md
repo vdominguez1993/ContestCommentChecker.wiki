@@ -15,3 +15,6 @@ Well, why not? I think python is a very easy language to use to play around and 
 ## I am having problems using this in my OS, can you help?
 My aim is to create an script platform independent, but sometimes I might mess up, so just let me know and I will try to fix it.
 
+## Why GPL?
+This projects aims to be open source and any person will be able to use it, but I don't want to loose credit of my work and the hours I spend in this project. If you need any other kind of licensing please let me know and I'm sure we can sort something out.
+
